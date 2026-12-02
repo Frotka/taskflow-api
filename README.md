@@ -1,4 +1,4 @@
-# TaskFlow API — КТ6. Финальный проект на Python (FastAPI)
+# TaskFlow API. Финальный проект на Python (FastAPI)
 
 Модульный REST API для управления проектами и задачами:
 - **4 функциональных модуля:** `auth`, `users`, `projects`, `tasks` (роутеры, сервисы, Pydantic-схемы).
